@@ -35,13 +35,7 @@ You must install the test tools.
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/frederic-benoist/fbsample-botraining/tags). 
-
-## Authors
-
-* **Frédéric BENOIST** - *Initial work* - [Expert PrestaShop](https://www.fbenoist.com)
-
-See also the list of [contributors](https://github.com/frederic-benoist/fbsample-botraining/Contributors) who participated in this project.
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/aquacommander/FBSampleBotTraining). 
 
 ## Licensing
 
